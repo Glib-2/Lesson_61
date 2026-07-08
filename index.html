@@ -9,17 +9,23 @@
         .div_1{
             display: flex;
             flex-direction: row;
-            border: 1px solid rgb(126, 126, 126);
+            border: 1.5px solid rgb(126, 126, 126);
             border-radius: 10px;
             padding: 15px;
             width: 300px;
             gap: 5px;
+            transition: background 0,3;
+            cursor: pointer;
         }
 
         .div_2{
             display: flex;
             justify-content: center;
             gap: 20px;
+        }
+
+        .div_1:active{
+            background-color: rgb();
         }
 
     </style>
@@ -29,14 +35,15 @@
     <p>ТЕМА ІНТЕРФЕЙСУ</p>
 <div class="div_2">
     <div class="div_1">
-    <input type="radio">
+    <input type="radio" name="theme">
     <h3>Світла</h3>
     </div>
 
      <div class="div_1">
-    <input type="radio">
+    <input type="radio" name="theme">
     <h3>Темна</h3>
     </div>
     </div>
+    <input type="s">
 </body>
 </html>
