@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-
-        .div_1{
+        .div_1 {
             display: flex;
             flex-direction: row;
             border: 1.5px solid rgb(126, 126, 126);
@@ -14,37 +14,47 @@
             padding: 15px;
             width: 300px;
             gap: 5px;
-            transition: background 0,3;
+            transition: background 0, 3;
             cursor: pointer;
         }
 
-        .div_2{
+        .div_2 {
             display: flex;
             justify-content: center;
             gap: 20px;
         }
 
-        .div_1:active{
+        .div_2:active {
+            color: blue;
+            border: blue;
+        }
+
+        label:has(input:checked) {
             color: rgb(43, 32, 197);
             border-color: rgb(43, 32, 197);
         }
-
     </style>
 </head>
+
 <body>
     <h2>Налаштування аккаунту</h2>
     <p>ТЕМА ІНТЕРФЕЙСУ</p>
-<div class="div_2">
-    <div class="div_1">
-    <input type="radio" name="theme">
-    <h3>Світла</h3>
+    <div class="div_2">
+
+
+        <label for="light" class="div_1">
+            <input type="radio" id="light" name="theme">
+            <h3>Світла</h3>
+        </label>
+
+
+        <label for="dark" class="div_1">
+            <input type="radio" id="light" name="theme">
+            <h3>Темна</h3>
+        </label>
+
     </div>
 
-     <div class="div_1">
-    <input type="radio" name="theme">
-    <h3>Темна</h3>
-    </div>
-    </div>
-    
 </body>
+
 </html>
